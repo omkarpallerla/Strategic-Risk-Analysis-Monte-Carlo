@@ -59,6 +59,19 @@ Decision: Skip survey (cost > EVSI) → invest directly
 
 ---
 
+## 📂 Repository Structure
+
+```
+Strategic-Risk-Analysis-Monte-Carlo/
+├── monte_carlo_analysis.py
+├── notebooks/01_Decision_Tree_Bayesian.ipynb
+├── outputs/                 # simulation_results.csv, monte_carlo_analysis.png
+├── analytics_dashboard.html
+└── requirements.txt
+```
+
+---
+
 ## 🚀 How to Run
 
 ```bash
@@ -70,6 +83,13 @@ jupyter notebook notebooks/01_Decision_Tree_Bayesian.ipynb
 
 ---
 
+
+## 🧪 Data & Reproducibility
+
+The case inputs (prices, costs, demand distribution) in `monte_carlo_analysis.py` are **illustrative stand-ins** for the GreenFleet case data, and the Python model is a simplified re-implementation of the original @RISK / PrecisionTree analysis. Running it gives a different NPV scale and (with these inputs) a decision to buy the survey, but the same shape of conclusion: 30,000 units is the best capacity and returns fall beyond 35,000. The $883M expected profit and loss probabilities above are from the original @RISK model.
+
+---
+
 <div align="center">
-  <sub>Built by <a href="https://github.com/omkarpallerla">Omkar Pallerla</a> · MS Business Analytics, ASU · BI Engineer · Power BI | Azure | GCP Certified</sub>
+  <sub><a href="https://github.com/omkarpallerla">Omkar Pallerla</a> · MS Business Analytics, ASU · Business Intelligence Analyst · Google Cloud | Azure | Databricks | Snowflake Certified</sub>
 </div>

@@ -6,6 +6,12 @@
 
 import numpy as np
 import pandas as pd
+import os
+os.makedirs("outputs", exist_ok=True)
+import os
+os.makedirs("outputs", exist_ok=True)
+import os
+os.makedirs("outputs", exist_ok=True)
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from scipy import stats
